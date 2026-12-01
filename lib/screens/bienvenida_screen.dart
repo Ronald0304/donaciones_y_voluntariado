@@ -14,10 +14,10 @@ class BienvenidaScreen extends StatelessWidget {
      final List<String> integrantes = [
       'Juan Pablo Camacho Flores',
       'Ronald Paul Gutierrez Mamani',
-      'Nombre del integrante 3',
-      'Nombre del integrante 4',
-      'Nombre del integrante 5',
-      'Nombre del integrante 6',
+      'Brayan Jamil Ticona Huaycho',
+      'Noe Roger Paredes Quino',
+      'Felipe Alessandro Limachi Colque',
+      'Mariam Naylea Portillo Ariscurinaga',
     ];
 
     return Scaffold(
